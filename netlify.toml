@@ -1,0 +1,6 @@
+[[redirects]]
+  from = "https://www.kenkoo.in/*"
+  to = "https://kenkoo.in/:splat"
+  status = 301
+  force = true
+
